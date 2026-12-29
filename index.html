@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elite wash — автомойка самообслуживания 24/7 в Алматы, Коммунальная, 8/1</title>
+<meta name="description" content="Elite wash — круглосуточная автомойка самообслуживания в Алматы на Коммунальной, 8/1, Жетысуский район. Три бокса, тёплая вода, пена, воск, пылесосы, размен монет. Оплата наличными. 4,8 в 2ГИС — 372 оценки.">
+<link rel="canonical" href="https://pro100site.github.io/elite-wash/">
+<meta name="theme-color" content="#F4FAFB">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_KZ">
+<meta property="og:site_name" content="Elite wash">
+<meta property="og:title" content="Elite wash — самомойка 24/7, Коммунальная 8/1">
+<meta property="og:description" content="Три бокса, тёплая вода, пена, воск, пылесосы. Круглосуточно, без выходных. Коммунальная 8/1 · 4,8 в 2ГИС.">
+<meta property="og:url" content="https://pro100site.github.io/elite-wash/">
+<meta property="og:image" content="https://pro100site.github.io/elite-wash/img/og-cover.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#F4FAFB;color:#08222A;font-family:'Golos Text',system-ui,sans-serif;font-size:16px;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 18px}
+h1,h2,h3,.display{font-family:'Unbounded',system-ui,sans-serif;font-weight:800;line-height:1.06;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(1.62rem,7.9vw,3.35rem)}
+h2{font-size:clamp(1.3rem,5.2vw,2.3rem);margin-top:10px}
+h3{font-size:clamp(.98rem,3.9vw,1.12rem);font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+/* header */
+.hd{position:sticky;top:0;z-index:40;background:rgba(244,250,251,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #D5E6EA}
+.hd-in{display:flex;align-items:center;gap:8px;min-height:64px}
+.brand{display:flex;align-items:center;gap:9px;flex:0 1 auto;min-width:0;text-decoration:none}
+.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(150deg,#12D6E8,#007D95);display:flex;align-items:center;justify-content:center;flex:0 0 auto;box-shadow:0 6px 16px rgba(0,125,149,.32)}
+.mark svg{width:24px;height:24px;display:block}
+.brand-txt{display:flex;flex-direction:column;min-width:0}
+.brand-name{font-family:'Unbounded',sans-serif;font-weight:800;font-size:15px;line-height:1;letter-spacing:.02em;white-space:nowrap}
+.brand-sub{font-size:10px;line-height:1.3;color:#527078;letter-spacing:.06em;text-transform:uppercase;display:none;white-space:nowrap}
+@media(min-width:620px){.brand-sub{display:block}}
+.hd-tel{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;min-width:42px;padding:0 11px;border-radius:999px;background:#00A8C6;color:#fff;font-weight:700;font-size:12.5px;text-decoration:none;white-space:nowrap;box-shadow:0 6px 14px rgba(0,168,198,.3)}
+.hd-tel svg{width:16px;height:16px;flex:none}
+.hd-tel .num{display:none}
+@media(min-width:760px){.hd-tel .num{display:inline}.hd-tel{padding:0 14px}}
+@media(max-width:359px){.brand-name{font-size:12.5px}.mark{width:32px;height:32px}.hd-tel{padding:0 8px;min-width:38px}}
+/* hero */
+.hero{padding:24px 0 28px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-90px;top:-60px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(18,214,232,.22),rgba(18,214,232,0) 68%);pointer-events:none}
+.hero-in{display:grid;gap:22px;position:relative}
+.kick{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border-radius:999px;background:#E4F7FA;border:1px solid #B5E4EC;font-size:11.5px;font-weight:600;letter-spacing:.01em;color:#006C82;font-family:'JetBrains Mono',monospace;text-transform:uppercase}
+.kick::before{content:"";width:7px;height:7px;border-radius:50%;background:#00C2DE;flex:none}
+.hero h1{margin:14px 0 14px;overflow-wrap:break-word}
+.hero h1 em{font-style:normal;color:#00A8C6}
+.lead{color:#3C5C64;font-size:clamp(.96rem,3.9vw,1.05rem);max-width:32em}
+.rate{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:16px 0 18px;font-size:12.5px}
+.rstar{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;background:#FFD23F;color:#1B1500;font-weight:800}
+.rmut{color:#527078}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 12px;border-radius:14px;border:1.5px solid transparent;text-decoration:none;font-weight:700;font-size:14.5px;text-align:center}
+.btn-wa{background:#00A8C6;color:#fff;box-shadow:0 10px 24px rgba(0,168,198,.28)}
+.btn-call{background:transparent;border-color:rgba(8,34,42,.35);color:#08222A}
+.hero-fig{position:relative;margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:#D5E6EA;box-shadow:0 24px 54px rgba(8,45,54,.2)}
+.hero-fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.plate{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(255,255,255,.95);border-radius:16px;padding:11px 14px 10px;box-shadow:0 12px 28px rgba(0,0,0,.16)}
+.plate-top{display:flex;align-items:baseline;gap:10px}
+.plate b{font-family:'Unbounded',sans-serif;font-size:21px;line-height:1;color:#06343D}
+.plate span{font-size:11.5px;color:#456771;font-weight:600}
+.ticks{height:14px;margin-top:8px;border-radius:4px;background:repeating-linear-gradient(90deg,#00A8C6 0 2px,rgba(0,168,198,.18) 2px 8px);-webkit-mask-image:linear-gradient(90deg,#000 0 62%,rgba(0,0,0,.35) 62% 100%);mask-image:linear-gradient(90deg,#000 0 62%,rgba(0,0,0,.35) 62% 100%)}
+/* meter strip */
+.meter{background:#06343D;color:#fff;position:relative;overflow:hidden}
+.meter::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,#12D6E8 0 2px,rgba(18,214,232,.25) 2px 9px)}
+.meter-in{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:20px 0 26px;text-align:center}
+.mi{font-family:'Unbounded',sans-serif;font-weight:700;font-size:clamp(.78rem,3vw,.96rem);line-height:1.2;padding:0 2px;color:#fff}
+.mi small{display:block;font-family:'JetBrains Mono',monospace;font-weight:500;font-size:9px;letter-spacing:.1em;color:#5FD8E8;margin-bottom:5px;text-transform:uppercase}
+/* sections */
+section{padding:42px 0 0}
+.lb{display:flex;align-items:center;gap:9px;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:#0089A3}
+.lb::before{content:"";width:22px;height:1px;background:#00A8C6;flex:none}
+.sub{color:#3C5C64;margin-top:12px;max-width:44em;font-size:14.5px}
+/* manual */
+.steps{list-style:none;margin:20px 0 0;padding:0}
+.step{display:grid;grid-template-columns:46px 1fr;gap:14px;padding:14px 0;position:relative}
+.step::before{content:"";position:absolute;left:22px;top:58px;bottom:-6px;border-left:2px dashed #BFDCE3}
+.step:last-child::before{display:none}
+.stnum{width:46px;height:46px;border-radius:14px;background:#E4F7FA;border:1px solid #B5E4EC;color:#00809A;font-family:'Unbounded',sans-serif;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.sttl{font-family:'Unbounded',sans-serif;font-weight:700;font-size:clamp(.94rem,3.7vw,1.08rem);line-height:1.22;padding-top:2px}
+.sdesc{margin-top:5px;color:#3C5C64;font-size:14px;line-height:1.55}
+/* posty grid */
+.posty{display:grid;gap:12px;margin-top:20px;grid-auto-rows:1fr}
+.pcard{background:#fff;border:1px solid #D5E6EA;border-radius:18px;padding:16px 16px 18px;position:relative}
+.pnum{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;color:#00A0BA;display:block;margin-bottom:8px}
+.pcard p{margin-top:6px;color:#3C5C64;font-size:13.5px;line-height:1.55}
+@media(min-width:640px){.posty{grid-template-columns:1fr 1fr}}
+@media(min-width:940px){.posty{grid-template-columns:repeat(3,1fr)}}
+/* gallery */
+.gal{display:grid;gap:10px;margin-top:20px}
+.gcell{position:relative;margin:0;border-radius:18px;overflow:hidden;background:#D5E6EA;aspect-ratio:16/11}
+.gcell img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gcell figcaption{position:absolute;left:10px;bottom:10px;padding:5px 10px;border-radius:9px;background:rgba(6,52,61,.82);color:#fff;font-size:11.5px;font-weight:600;backdrop-filter:blur(4px)}
+@media(min-width:820px){.gal{grid-template-columns:repeat(3,1fr);gap:12px}}
+/* reviews */
+.rgrid{display:grid;gap:12px;margin-top:20px;grid-auto-rows:1fr}
+.rcard{background:#fff;border:1px solid #D5E6EA;border-radius:18px;padding:16px 16px 18px}
+.rq{font-size:14.5px;line-height:1.6;color:#0E2E36}
+.rw{margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#5A7C85}
+.rnote{margin-top:14px;padding:14px 16px;border:1px dashed #B5D6DE;border-radius:14px;color:#3C5C64;font-size:13.5px;line-height:1.6}
+.rnote b{color:#08222A}
+@media(min-width:820px){.rgrid{grid-template-columns:repeat(3,1fr)}}
+/* contacts */
+.cgrid{display:grid;gap:16px;margin-top:22px}
+.cinfo{display:grid;gap:0;background:#fff;border:1px solid #D5E6EA;border-radius:20px;overflow:hidden;margin:0}
+.crow{display:grid;grid-template-columns:104px 1fr;gap:10px;padding:13px 15px;border-bottom:1px solid #E4F0F3}
+.crow:last-child{border-bottom:0}
+.crow dt{margin:0;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.07em;text-transform:uppercase;color:#5A7C85;padding-top:3px}
+.crow dd{margin:0;font-size:15px;font-weight:600;line-height:1.45;word-break:break-word;min-width:0}
+.crow dd a{color:#0089A3;text-decoration:none}
+#map{height:320px;border-radius:20px;overflow:hidden;background:#D5E6EA;border:1px solid #D5E6EA}
+.leaflet-container{font:inherit}
+/* final */
+.final{margin-top:44px;padding:42px 0;background:#06343D;color:#fff;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(90deg,#12D6E8 0 2px,rgba(18,214,232,.25) 2px 9px)}
+.final .lb{color:#5FD8E8}
+.final .lb::before{background:#5FD8E8}
+.final h2{color:#fff}
+.final p{margin-top:12px;font-size:14.5px;max-width:36em;color:#B7DCE3}
+.final .cta{max-width:520px;margin-top:18px}
+.final .btn-wa{background:#12D6E8;color:#06343D;box-shadow:none}
+.final .btn-call{background:transparent;border-color:rgba(255,255,255,.4);color:#fff}
+/* footer + sticky */
+.ft{background:#04222A;padding:20px 0 96px;font-size:12.5px;color:#8FB3BB}
+.ft-in{display:flex;flex-direction:column;gap:8px}
+.ft .made{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:underline;color:#fff}
+@media(min-width:760px){.ft{padding-bottom:26px}.ft-in{flex-direction:row;justify-content:space-between;align-items:center}}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 14px 12px;background:linear-gradient(180deg,rgba(244,250,251,0),rgba(244,250,251,.97) 34%);transform:translateY(130%);transition:transform .22s ease;pointer-events:none}
+.sticky.on{transform:translateY(0);pointer-events:auto}
+.sticky a{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:14px;text-decoration:none;font-weight:700;font-size:14px}
+.sticky .s1{background:#00A8C6;color:#fff}
+.sticky .s2{background:#fff;border:1.5px solid #BFDCE3;color:#08222A}
+@media(min-width:760px){.sticky{display:none}}
+@media(min-width:900px){
+  .hero{padding:36px 0 40px}
+  .hero-in{grid-template-columns:1.03fr .97fr;gap:42px;align-items:stretch}
+  .hero-copy{display:flex;flex-direction:column;justify-content:center}
+  .hero-fig{aspect-ratio:auto;min-height:400px;height:100%}
+  .steps{max-width:880px}
+  .cgrid{grid-template-columns:1fr 1fr;align-items:stretch}
+  #map{height:100%;min-height:440px}
+}
+</style>
+</head>
+<body>
+<header class="hd"><div class="wrap hd-in">
+  <a class="brand" href="#top" aria-label="Elite wash — на главную"><span class="mark"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><path d="M12 3.2c3.4 4 5.4 6.6 5.4 9.4a5.4 5.4 0 1 1-10.8 0c0-2.8 2-5.4 5.4-9.4z" fill="#fff" fill-opacity=".22"/><path d="M12 3.2c3.4 4 5.4 6.6 5.4 9.4a5.4 5.4 0 0 1-10.8 0c0-2.8 2-5.4 5.4-9.4z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.4 12.7h5.2M9.4 15.4h5.2M9.4 10h3" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="brand-txt"><span class="brand-name">ELITE WASH</span><span class="brand-sub">самомойка · 24/7</span></span></a>
+  <a class="hd-tel" href="tel:+77765555459"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5c0 8 7 15 15 15l1.5-3.5-4-2-2 2c-2.5-1.2-5.8-4.5-7-7l2-2-2-4L4 5z"/></svg><span class="num">+7 776 555 54 59</span></a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-in">
+  <div class="hero-copy">
+    <span class="kick">Коммунальная, 8/1 · Жетысуский район</span>
+    <h1>Самомойка <em>24/7</em>:<br>три бокса,<br>тёплая вода</h1>
+    <p class="lead">Elite wash — автомойка самообслуживания на Коммунальной, 8/1. Пена, тёплая вода под давлением, воск и пылесосы: моешь сам, в своём темпе, в любое время суток.</p>
+    <div class="rate"><span class="rstar">★ 4,8 в 2ГИС</span><span class="rmut">372 оценки · 120 отзывов · круглосуточно</span></div>
+    <div class="cta"><a class="btn btn-wa" href="https://wa.me/77765555459" rel="noopener">Написать в WhatsApp</a><a class="btn btn-call" href="tel:+77765555459">Позвонить</a></div>
+  </div>
+  <figure class="hero-fig"><img src="img/hero.jpg" width="1040" height="780" alt="Автомойка самообслуживания Elite wash в Алматы: автомобиль в пене в боксе"><div class="plate"><div class="plate-top"><b>24/7</b><span>без выходных · три бокса</span></div><div class="ticks" aria-hidden="true"></div></div></figure>
+</div></section>
+<div class="meter"><div class="wrap meter-in">
+  <span class="mi"><small>Боксы</small>3 поста</span>
+  <span class="mi"><small>Оплата</small>монеты 50 и 100 ₸</span>
+  <span class="mi"><small>Ориентир</small>м. Райымбек батыра</span>
+</div></div>
+<section class="how"><div class="wrap">
+  <span class="lb">Инструкция</span>
+  <h2>Как помыть машину самому</h2>
+  <p class="sub">Пять шагов — от заезда до чистой машины. Никто не стоит над душой: администратор только разменивает монеты и подсказывает.</p>
+  <ol class="steps"><li class="step"><span class="stnum">01</span><div><div class="sttl">Заезжай в свободный бокс</div><p class="sdesc">Три бокса, перед ними парковка: можно спокойно встать и протереть машину после мойки.</p></div></li><li class="step"><span class="stnum">02</span><div><div class="sttl">Разменяй монеты</div><p class="sdesc">Монетоприёмники принимают 50 и 100 ₸. Если мелочи нет — разменяют на месте у администратора.</p></div></li><li class="step"><span class="stnum">03</span><div><div class="sttl">Пена → вода → воск</div><p class="sdesc">Сначала густая пена, потом тёплая вода под давлением, в конце — защитный воск.</p></div></li><li class="step"><span class="stnum">04</span><div><div class="sttl">Пылесос и сушка</div><p class="sdesc">Пылесос для салона, швабра, козырёк для поликов и сушилка для ковриков — всё на посту.</p></div></li><li class="step"><span class="stnum">05</span><div><div class="sttl">Протри и уезжай</div><p class="sdesc">Уехал — бокс свободен. Работаем круглосуточно и без выходных.</p></div></li></ol>
+</div></section>
+<section class="post"><div class="wrap">
+  <span class="lb">Что на посту</span>
+  <h2>Всё для мойки своими руками</h2>
+  <p class="sub">Оборудование и удобства, которые гости отмечают в отзывах на 2ГИС.</p>
+  <div class="posty"><article class="pcard"><span class="pnum">01</span><h3>Пена и бесконтактная мойка</h3><p>Густая пена размягчает грязь, вода под давлением смывает её без щётки.</p></article><article class="pcard"><span class="pnum">02</span><h3>Тёплая вода</h3><p>Гости пишут, что вода тёплая даже зимой, а напор ровный и сильный.</p></article><article class="pcard"><span class="pnum">03</span><h3>Воск</h3><p>Финальный слой защищает кузов и облегчает следующую мойку.</p></article><article class="pcard"><span class="pnum">04</span><h3>Пылесос</h3><p>Пылесосы для салона: в отзывах — работают, в отличие от многих моек.</p></article><article class="pcard"><span class="pnum">05</span><h3>Коврики и полики</h3><p>Козырёк для поликов, сушилка для ковриков и швабра — всё под рукой.</p></article><article class="pcard"><span class="pnum">06</span><h3>Размен и инвентарь</h3><p>Монеты 50 и 100 ₸, размен у администратора, щётки и тряпки на месте.</p></article></div>
+</div></section>
+<section class="shots"><div class="wrap">
+  <span class="lb">С поста</span>
+  <h2>Как это выглядит</h2>
+  <div class="gal"><figure class="gcell"><img src="img/foam.jpg" width="760" height="523" alt="Пена на кузове автомобиля в боксе Elite wash" loading="lazy"><figcaption>Пена на кузове</figcaption></figure><figure class="gcell"><img src="img/vacuum.jpg" width="760" height="523" alt="Пылесос на посту самомойки Elite wash" loading="lazy"><figcaption>Пылесос на посту</figcaption></figure><figure class="gcell"><img src="img/night.jpg" width="760" height="523" alt="Три бокса автомойки самообслуживания Elite wash ночью" loading="lazy"><figcaption>Три бокса ночью</figcaption></figure></div>
+</div></section>
+<section class="revs"><div class="wrap">
+  <span class="lb">Отзывы</span>
+  <h2>Что пишут в 2ГИС</h2>
+  <div class="rgrid"><article class="rcard"><p class="rq">«Пена густая, напор мощный. Щётки есть, пылесосы работают — чисто и по порядку»</p><p class="rw">Гость 2ГИС</p></article><article class="rcard"><p class="rq">«Администратор разменял монеты и помог помыть машину — я приехала с детьми»</p><p class="rw">Гость 2ГИС</p></article><article class="rcard"><p class="rq">«Лучшая мойка на районе: приезжаю с другого конца города, вода тёплая, напор отличный»</p><p class="rw">Гость 2ГИС</p></article></div>
+  <p class="rnote"><b>Оплата только наличными:</b> карты и QR не принимают, монеты разменивают на месте. По отзывам гостей, 100 ₸ — около минуты, а наружная мойка седана выходит в 400–800 ₸.</p>
+</div></section>
+<section id="contacts"><div class="wrap">
+  <span class="lb">Контакты</span>
+  <h2>Коммунальная, 8/1 — найти</h2>
+  <div class="cgrid">
+    <dl class="cinfo">
+      <div class="crow"><dt>Адрес</dt><dd>Коммунальная улица, 8/1, 1 этаж<br>Жетысуский район, Алматы, 050050</dd></div>
+      <div class="crow"><dt>Телефон</dt><dd><a href="tel:+77765555459">+7 776 555 54 59</a></dd></div>
+      <div class="crow"><dt>WhatsApp</dt><dd><a href="https://wa.me/77765555459" rel="noopener">Написать в WhatsApp</a></dd></div>
+      <div class="crow"><dt>Instagram</dt><dd><a href="https://instagram.com/elitewash_selfservice" rel="noopener">@elitewash_selfservice</a></dd></div>
+      <div class="crow"><dt>Часы работы</dt><dd>Круглосуточно, без выходных</dd></div>
+      <div class="crow"><dt>Оплата</dt><dd>Наличные, монеты 50 и 100 ₸, размен на месте</dd></div>
+      <div class="crow"><dt>Ориентир</dt><dd>Метро «Райымбек батыра» — около 1 км</dd></div>
+      <div class="crow"><dt>2ГИС</dt><dd><a href="https://2gis.kz/almaty/firm/70000001055107116" rel="noopener">Карточка фирмы</a></dd></div>
+    </dl>
+    <div id="map" role="img" aria-label="Карта: Коммунальная улица, 8/1, Алматы"></div>
+  </div>
+</div></section>
+<section class="final"><div class="wrap">
+  <span class="lb">Заезжайте</span>
+  <h2>Коммунальная, 8/1 —<br>открыто круглосуточно</h2>
+  <p>Приезжайте в любой час: три бокса, тёплая вода, пена, воск и пылесосы. Если нужен размен или что-то не работает — напишите или позвоните.</p>
+  <div class="cta"><a class="btn btn-wa" href="https://wa.me/77765555459" rel="noopener">Написать в WhatsApp</a><a class="btn btn-call" href="tel:+77765555459">Позвонить</a></div>
+</div></section>
+</main>
+<footer class="ft"><div class="wrap ft-in">
+  <span>Elite wash · Коммунальная улица, 8/1, Алматы · круглосуточно</span>
+  <a class="made" href="https://fntai.org" target="_blank" rel="noopener">Сайт сделан бесплатно · FNT AI</a>
+</div></footer>
+<div class="sticky" id="sticky"><a class="s1" href="https://wa.me/77765555459" rel="noopener">WhatsApp</a><a class="s2" href="tel:+77765555459">Позвонить</a></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var map = L.map('map',{scrollWheelZoom:false}).setView([43.272022,76.931656],16);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+  L.marker([43.272022,76.931656]).addTo(map).bindPopup('<b>Elite wash</b><br>Коммунальная, 8/1 · круглосуточно');
+  var st = document.getElementById('sticky');
+  function onScroll(){ st.classList.toggle('on', window.scrollY > window.innerHeight*0.7); }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+</script>
+<style>
+.lng-wrap{display:flex;justify-content:center;flex:1 1 auto;min-width:0;padding:0 8px}
+.lng{display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:4px;
+  background:rgba(10,14,20,.55);border-radius:999px;backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.lng button{display:flex;align-items:center;gap:5px;border:0;cursor:pointer;padding:4px 8px;
+  border-radius:999px;background:transparent;color:#fff;font:600 11px/1 system-ui,sans-serif;
+  letter-spacing:.04em;opacity:.75;transition:background .15s,opacity .15s}
+.lng button.on{background:#fff;color:#0B1220;opacity:1}
+.lng svg{width:16px;height:11px;border-radius:2px;display:block}
+@media(max-width:520px){.lng button{padding:3px 6px;font-size:10px}.lng b{display:none}.lng-wrap{padding:0 4px}}
+</style>
+<script>
+(function(){
+  var DICT = {"Elite wash — автомойка самообслуживания 24/7 в Алматы, Коммунальная, 8/1": "Elite wash — Алматыдағы 24/7 өзіне-өзі қызмет көрсететін автожуу, Коммунальная, 8/1", "самомойка · 24/7": "өзің жу · 24/7", "Коммунальная, 8/1 · Жетысуский район": "Коммунальная, 8/1 · Жетісу ауданы", "Самомойка": "Өзің жу", "три бокса,": "үш бокс,", "тёплая вода": "жылы су", "Elite wash — автомойка самообслуживания на Коммунальной, 8/1. Пена, тёплая вода под давлением, воск и пылесосы: моешь сам, в своём темпе, в любое время суток.": "Elite wash — Коммунальная, 8/1 мекенжайындағы өзіне-өзі қызмет көрсететін автожуу. Көбік, қысыммен жылы су, балауыз және шаңсорғыштар: өзіңіз жуасыз, өз қарқыныңызбен, тәуліктің кез келген уақытында.", "★ 4,8 в 2ГИС": "★ 2ГИС-те 4,8", "372 оценки · 120 отзывов · круглосуточно": "372 баға · 120 пікір · тәулік бойы", "Написать в WhatsApp": "WhatsApp-қа жазу", "Позвонить": "Қоңырау шалу", "без выходных · три бокса": "демалыссыз · үш бокс", "Боксы": "Бокстар", "3 поста": "3 пост", "Оплата": "Төлем", "монеты 50 и 100 ₸": "50 және 100 ₸ монеталар", "Ориентир": "Бағдар", "м. Райымбек батыра": "«Райымбек батыр» метросы", "Инструкция": "Нұсқаулық", "Как помыть машину самому": "Көлікті өзіңіз қалай жуасыз", "Пять шагов — от заезда до чистой машины. Никто не стоит над душой: администратор только разменивает монеты и подсказывает.": "Бес қадам — кіруден таза көлікке дейін. Ешкім қадалып тұрмайды: әкімші тек монета айырбастап, кеңес береді.", "Заезжай в свободный бокс": "Бос боксқа кір", "Три бокса, перед ними парковка: можно спокойно встать и протереть машину после мойки.": "Үш бокс, алдында тұрақ: жуғаннан кейін көлікті сабырмен сүртіп алуға болады.", "Разменяй монеты": "Монета айырбаста", "Монетоприёмники принимают 50 и 100 ₸. Если мелочи нет — разменяют на месте у администратора.": "Монета қабылдағыштар 50 және 100 ₸ қабылдайды. Ұсақ ақша болмаса — сол жерде әкімші айырбастайды.", "Пена → вода → воск": "Көбік → су → балауыз", "Сначала густая пена, потом тёплая вода под давлением, в конце — защитный воск.": "Алдымен қою көбік, содан кейін қысыммен жылы су, соңында — қорғаныш балауыз.", "Пылесос и сушка": "Шаңсорғыш және кептіру", "Пылесос для салона, швабра, козырёк для поликов и сушилка для ковриков — всё на посту.": "Салонға арналған шаңсорғыш, еден тазалағыш, поликке арналған күнқағар және кілемше кептіргіш — бәрі постта.", "Протри и уезжай": "Сүртіп, жолға шық", "Уехал — бокс свободен. Работаем круглосуточно и без выходных.": "Кеттің — бокс бос. Тәулік бойы, демалыссыз жұмыс істейміз.", "Что на посту": "Постта не бар", "Всё для мойки своими руками": "Өз қолыңмен жууға арналғанның бәрі", "Оборудование и удобства, которые гости отмечают в отзывах на 2ГИС.": "Қонақтар 2ГИС пікірлерінде атап өткен жабдық пен қолайлықтар.", "Пена и бесконтактная мойка": "Көбік және байланыссыз жуу", "Густая пена размягчает грязь, вода под давлением смывает её без щётки.": "Қою көбік кірді жібітеді, қысыммен су оны щеткасыз жуып кетіреді.", "Тёплая вода": "Жылы су", "Гости пишут, что вода тёплая даже зимой, а напор ровный и сильный.": "Қонақтар су қыста да жылы, ал қысым біркелкі әрі күшті деп жазады.", "Воск": "Балауыз", "Финальный слой защищает кузов и облегчает следующую мойку.": "Соңғы қабат шанақты қорғайды және келесі жууды жеңілдетеді.", "Пылесос": "Шаңсорғыш", "Пылесосы для салона: в отзывах — работают, в отличие от многих моек.": "Салонға арналған шаңсорғыштар: пікірлерде — көптеген жуудан өзгеше, жұмыс істейді.", "Коврики и полики": "Кілемшелер мен поликтер", "Козырёк для поликов, сушилка для ковриков и швабра — всё под рукой.": "Поликке күнқағар, кілемше кептіргіш және еден тазалағыш — бәрі қол астында.", "Размен и инвентарь": "Айырбас және құрал-сайман", "Монеты 50 и 100 ₸, размен у администратора, щётки и тряпки на месте.": "50 және 100 ₸ монеталар, әкімшіден айырбас, щетка мен шүберек сол жерде.", "С поста": "Посттан", "Как это выглядит": "Ол қалай көрінеді", "Пена на кузове": "Шанақтағы көбік", "Пылесос на посту": "Посттағы шаңсорғыш", "Три бокса ночью": "Түндегі үш бокс", "Отзывы": "Пікірлер", "Что пишут в 2ГИС": "2ГИС-те не жазады", "«Пена густая, напор мощный. Щётки есть, пылесосы работают — чисто и по порядку»": "«Көбік қою, қысым мықты. Щеткалар бар, шаңсорғыштар жұмыс істейді — таза әрі рет-ретімен»", "Гость 2ГИС": "2ГИС қонағы", "«Администратор разменял монеты и помог помыть машину — я приехала с детьми»": "«Әкімші монета айырбастап, көлікті жууға көмектесті — мен балаларыммен келген едім»", "«Лучшая мойка на районе: приезжаю с другого конца города, вода тёплая, напор отличный»": "«Ауданымдағы ең жақсы жуу: қаланың ар жағынан әдейі келемін, су жылы, қысым тамаша»", "Оплата только наличными:": "Төлем тек қолма-қол ақшамен:", "карты и QR не принимают, монеты разменивают на месте. По отзывам гостей, 100 ₸ — около минуты, а наружная мойка седана выходит в 400–800 ₸.": "карта мен QR қабылданбайды, монеталарды сол жерде айырбастайды. Қонақтар пікірі бойынша, 100 ₸ — шамамен бір минут, ал седанды сыртынан жуу 400–800 ₸ шығады.", "Контакты": "Байланыс", "Коммунальная, 8/1 — найти": "Коммунальная, 8/1 — қалай табу", "Адрес": "Мекенжай", "Коммунальная улица, 8/1, 1 этаж": "Коммунальная көшесі, 8/1, 1 қабат", "Жетысуский район, Алматы, 050050": "Жетісу ауданы, Алматы, 050050", "Телефон": "Телефон", "Часы работы": "Жұмыс уақыты", "Круглосуточно, без выходных": "Тәулік бойы, демалыссыз", "Наличные, монеты 50 и 100 ₸, размен на месте": "Қолма-қол ақша, 50 және 100 ₸ монеталар, сол жерде айырбас", "Метро «Райымбек батыра» — около 1 км": "«Райымбек батыр» метросы — шамамен 1 км", "2ГИС": "2ГИС", "Карточка фирмы": "Фирма карточкасы", "Заезжайте": "Келіңіздер", "Коммунальная, 8/1 —": "Коммунальная, 8/1 —", "открыто круглосуточно": "тәулік бойы ашық", "Приезжайте в любой час: три бокса, тёплая вода, пена, воск и пылесосы. Если нужен размен или что-то не работает — напишите или позвоните.": "Кез келген сағатта келіңіз: үш бокс, жылы су, көбік, балауыз және шаңсорғыштар. Айырбас керек болса немесе бірдеңе істемесе — жазыңыз немесе қоңырау шалыңыз.", "Elite wash · Коммунальная улица, 8/1, Алматы · круглосуточно": "Elite wash · Коммунальная көшесі, 8/1, Алматы · тәулік бойы", "Сайт сделан бесплатно · FNT AI": "Сайт тегін жасалды · FNT AI", "Elite wash — на главную": "Elite wash — басты бетке", "Автомойка самообслуживания Elite wash в Алматы: автомобиль в пене в боксе": "Алматыдағы Elite wash өзіне-өзі қызмет көрсететін автожуу: көбік ішіндегі автомобиль бокста", "Пена на кузове автомобиля в боксе Elite wash": "Elite wash боксындағы көлік шанағындағы көбік", "Пылесос на посту самомойки Elite wash": "Elite wash өзіндік жууының постындағы шаңсорғыш", "Три бокса автомойки самообслуживания Elite wash ночью": "Түндегі Elite wash өзіне-өзі қызмет көрсететін автожуудың үш боксы", "Карта: Коммунальная улица, 8/1, Алматы": "Карта: Коммунальная көшесі, 8/1, Алматы"};
+  var DEFAULT = 'kk';
+  var KEY = 'prosite_lang';
+  var root = document.documentElement;
+  var TITLE0 = document.title;
+
+  function walk(node, cb){
+    if (node.nodeType === 3) { cb(node); return; }
+    if (node.nodeType !== 1) return;
+    if (node.tagName === 'SCRIPT' || node.tagName === 'STYLE' || node.tagName === 'TEXTAREA') return;
+    if (node.classList && node.classList.contains('lng')) return;
+    for (var i = 0; i < node.childNodes.length; i++) walk(node.childNodes[i], cb);
+  }
+  function swapAttr(el, name){
+    var v = el.getAttribute(name);
+    if (!v) return;
+    if (el.getAttribute('data-orig-' + name) === null) el.setAttribute('data-orig-' + name, v);
+    var key = v.trim();
+    if (DICT[key]) el.setAttribute(name, v.replace(key, DICT[key]));
+    else {
+      var orig = el.getAttribute('data-orig-' + name);
+      if (orig) el.setAttribute(name, orig);
+    }
+  }
+  function translate(){
+    walk(document.body, function (t) {
+      var v = t.nodeValue;
+      if (!v || !v.trim()) return;
+      if (t.__ru === undefined) t.__ru = v;
+      var key = v.trim();
+      if (DICT[key]) {
+        var pre = v.slice(0, v.indexOf(key));
+        var post = v.slice(v.indexOf(key) + key.length);
+        t.nodeValue = pre + DICT[key] + post;
+      } else {
+        t.nodeValue = t.__ru;
+      }
+    });
+    ['alt','aria-label','title','placeholder'].forEach(function (a) {
+      document.querySelectorAll('[' + a + ']').forEach(function (el) { swapAttr(el, a); });
+    });
+    document.title = DICT[document.title.trim()] || TITLE0;
+  }
+  function setLang(lang){
+    var kk = lang === 'kk';
+    if (kk) translate();
+    else walk(document.body, function (t) { if (t.__ru !== undefined) t.nodeValue = t.__ru; });
+    if (!kk) {
+      document.title = TITLE0;
+      ['alt','aria-label','title','placeholder'].forEach(function (a) {
+        document.querySelectorAll('[' + a + ']').forEach(function (el) {
+          var o = el.getAttribute('data-orig-' + a);
+          if (o) el.setAttribute(a, o);
+        });
+      });
+    }
+    root.setAttribute('lang', kk ? 'kk' : 'ru');
+    document.querySelectorAll('.lng button').forEach(function (b) {
+      b.classList.toggle('on', b.getAttribute('data-lang') === lang);
+    });
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+  }
+
+  var sw = document.createElement('div');
+  sw.className = 'lng';
+  sw.setAttribute('role', 'group');
+  sw.setAttribute('aria-label', 'Тіл / Язык');
+  sw.innerHTML = '<button type="button" data-lang="kk">' + "<svg viewBox=\"0 0 16 11\" width=\"16\" height=\"11\" aria-hidden=\"true\"><rect width=\"16\" height=\"11\" fill=\"#00AFCA\"/><circle cx=\"8\" cy=\"5.5\" r=\"2.2\" fill=\"#FEC50C\"/><circle cx=\"8\" cy=\"5.5\" r=\"1\" fill=\"#00AFCA\"/><path d=\"M2.4 5.5c1.2-1.1 2.4-1.1 3.6 0-1.2 1.1-2.4 1.1-3.6 0z\" fill=\"#FEC50C\"/><path d=\"M10 5.5c1.2-1.1 2.4-1.1 3.6 0-1.2 1.1-2.4 1.1-3.6 0z\" fill=\"#FEC50C\"/></svg>" + '<b>KZ</b></button>' +
+                 '<button type="button" data-lang="ru">' + "<svg viewBox=\"0 0 16 11\" width=\"16\" height=\"11\" aria-hidden=\"true\"><rect width=\"16\" height=\"3.67\" fill=\"#fff\"/><rect y=\"3.67\" width=\"16\" height=\"3.67\" fill=\"#0039A6\"/><rect y=\"7.34\" width=\"16\" height=\"3.66\" fill=\"#D52B1E\"/></svg>" + '<b>RU</b></button>';
+  var bar = document.createElement('div');
+  bar.className = 'lng-wrap';
+  bar.appendChild(sw);
+  var hdBox = document.querySelector('header .hd-in') || document.querySelector('header .wrap') || document.querySelector('header');
+  if (hdBox) {
+    var tel = hdBox.querySelector('a[href^="tel:"], .hd-tel, .tel');
+    if (tel && tel.parentNode === hdBox) hdBox.insertBefore(bar, tel);
+    else hdBox.appendChild(bar);
+  } else {
+    document.body.insertBefore(bar, document.body.firstChild);
+  }
+  sw.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    setLang(b.getAttribute('data-lang'));
+  });
+
+  var lang = DEFAULT;
+  try { lang = localStorage.getItem(KEY) || DEFAULT; } catch (e) {}
+  setLang(lang);
+})();
+</script>
+</body>
+</html>
